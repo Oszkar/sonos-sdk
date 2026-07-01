@@ -38,7 +38,9 @@ tracing = "0.1"
 tracing-subscriber = { workspace = true }
 
 # HTTP and networking
-reqwest = "0.11"
+# LOCAL PATCH (oto): removed unused `reqwest` dependency - grep shows
+# zero references to it anywhere in this crate's source. It only pulled
+# in native-tls/openssl-sys for nothing.
 warp = "0.3"
 
 # Collections and utilities for event processing

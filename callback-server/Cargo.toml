@@ -17,7 +17,9 @@ warp = "0.3"
 bytes = "1.0"
 async-trait = "0.1"
 thiserror = "1.0"
-reqwest = "0.11"
+# LOCAL PATCH (oto): removed unused `reqwest` dependency - grep shows
+# zero references to it anywhere in this crate's source. It only pulled
+# in native-tls/openssl-sys for nothing.
 uuid = { version = "1.0", features = ["v4"] }
 url = "2.0"
 tracing = "0.1"
